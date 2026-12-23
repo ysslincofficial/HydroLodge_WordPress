@@ -1,9 +1,5 @@
-# Hydro Lodge WordPress
+# Hydro Lodge WordPress Repository
 
-This repository contains website-related code associated with the broader [Hydro Lodge project](https://github.com/ysslincofficial/Hydro-Lodge-App). See the project gateway for its mission, current status, related repositories, and support priorities.
+This repository currently contains only this README; no WordPress theme, plugin, or site source files are tracked here. It is reserved for website-related work associated with Hydro Lodge.
 
-This repository is one supporting component; it does not by itself describe or demonstrate the companion app, sensor research, or a deployed integrated Hydro Lodge system.
-
-## License
-
-Original Hydro Lodge project materials in this repository are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). Third-party software and materials remain subject to their own terms.
+The overall project overview is maintained separately in the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/PROJECT_OVERVIEW.md). If website code is added here, document its local setup and deployment steps in this README.
