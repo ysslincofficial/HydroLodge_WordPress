@@ -1,12 +1,12 @@
 # Hydro Lodge WordPress Repository
 
-This repository currently contains only this README; no WordPress theme, plugin, or site source files are tracked here. It is reserved for website-related work associated with Hydro Lodge.
+This repository is reserved for Hydro Lodge website work, but currently contains only this README. No WordPress theme, plugin, or site source files are tracked here.
 
 The overall project overview is maintained separately in the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge). If website code is added here, document its local setup and deployment steps in this README.
 
 ## What support enables
 
-Support helps prepare web content and the technical groundwork for Hydro Lodge's online educational resources as website work progresses. This repository currently contains documentation only; future development work will be documented here.
+Support can help prepare Hydro Lodge website content and future implementation work. This repository currently contains only its README; no WordPress theme, plugin, or site source is tracked here.
 
 We share what is working, what remains experimental, and what we are working toward.
 
